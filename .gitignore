@@ -1,0 +1,21 @@
+﻿# Data files (never commit raw data)
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+*.vcf
+*.fq
+
+# Output directories
+qc_reports/
+trimmed/
+assembly/
+blast_results/
+raxml_output/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
